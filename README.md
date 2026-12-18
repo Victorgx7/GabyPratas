@@ -1,4 +1,4 @@
-# GabyPratas — GabyPratas 
+# GabyPratas
 
 Vitrine e base de e-commerce minimalista para joias em **Prata 925** e **Banho de Ouro 18k**, construída com **Next.js (App Router)**, **JavaScript** e **Tailwind CSS**.
 

@@ -9,9 +9,9 @@ const PILLARS = [
   },
   {
     icon: Sparkles,
-    title: "Banho de Ouro 18k",
+    title: "Garantia vitalícia em nossas peças",
     description:
-      "Camada nobre de alta espessura e verniz protetor que preserva a tonalidade champanhe sofisticada.",
+      "Garantia de por vida em todas as nossas peças, com reposição gratuita em caso de defeito de fabricação.",
   },
   {
     icon: ShieldCheck,
@@ -21,7 +21,7 @@ const PILLARS = [
   },
   {
     icon: Truck,
-    title: "Envio Seguro",
+    title: "Envio Seguro e rápido",
     description:
       "Embalagem rígida discreta, rastreamento completo em todo o Brasil e proteção integral até a entrega.",
   },

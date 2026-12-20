@@ -4,10 +4,13 @@ export default function Footer() {
       <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-8 px-4 text-center sm:px-6 md:flex-row md:text-left lg:px-10">
         <div>
           <span className="font-serif text-2xl font-medium tracking-editorial text-ink-primary">
-            NOIRÉ
+            Gaby Pratas
+          </span>
+          <span className="mt-1 block text-[9px] font-light uppercase tracking-[0.28em] text-ink-secondary sm:text-[10px]">
+            Joias em Prata 925
           </span>
           <p className="mt-2 text-[11px] font-light uppercase tracking-[0.24em] text-ink-secondary">
-            Prata 925 &amp; Banho de Ouro 18k
+            Prata 925 | Garantia Vitalícia | Entrega Rápida
           </p>
         </div>
 
@@ -30,7 +33,7 @@ export default function Footer() {
         </div>
 
         <p className="text-[11px] font-light text-ink-secondary">
-          © {new Date().getFullYear()} NOIRÉ Joias. Todos os direitos reservados.
+          © {new Date().getFullYear()} Gaby Pratas. Todos os direitos reservados.
         </p>
       </div>
     </footer>

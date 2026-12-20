@@ -3,7 +3,6 @@
 export const FILTERS = [
   "Todos",
   "Prata 925",
-  "Banho de Ouro 18k",
   "Anéis",
   "Colares",
   "Brincos",

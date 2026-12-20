@@ -42,7 +42,7 @@ export default function HeroBanner() {
           </h1>
 
           <p className="mt-6 max-w-md text-sm font-light leading-relaxed tracking-wide text-ink-secondary sm:text-[15px]">
-            Joias minimalistas em Prata 925 legítima e Banho de Ouro 18k
+            Joias minimalistas em Prata 925 legítima e vitalicia,
             desenhadas para atravessar tendências com absoluta sofisticação.
           </p>
 

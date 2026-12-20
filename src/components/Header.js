@@ -77,10 +77,10 @@ export default function Header({
             className="group flex flex-col leading-none"
           >
             <span className="font-serif text-xl font-medium tracking-editorial text-ink-primary transition-colors group-hover:text-silver-light sm:text-2xl">
-              NOIRÉ
+              Gaby Pratas
             </span>
             <span className="mt-1 text-[9px] font-light uppercase tracking-[0.28em] text-ink-secondary sm:text-[10px]">
-              Prata 925 &amp; Ouro 18k
+              Prata 925
             </span>
           </a>
         </div>

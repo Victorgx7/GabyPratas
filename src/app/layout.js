@@ -2,9 +2,9 @@ import { CartProvider } from "@/context/CartContext";
 import "./globals.css";
 
 export const metadata = {
-  title: "NOIRÉ | Joias em Prata 925 & Banho de Ouro 18k",
+  title: "Gaby Pratas | Joias em Prata 925",
   description:
-    "Vitrine editorial de joias contemporâneas em Prata 925 legítima e Banho de Ouro 18k hipoalergênico. Sofisticação minimalista em cada detalhe.",
+    "Vitrine editorial de joias contemporâneas em Prata 925 legítima com garantia vitalicia. Sofisticação minimalista em cada detalhe.",
 };
 
 export const viewport = {

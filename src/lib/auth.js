@@ -143,9 +143,9 @@ export function getLojaIdAtual(req) {
 
 export function getUsuarioAdminAtual() {
   return {
-    nome: 'Helena Vasconcelos',
+    nome: 'Gabrielly T. Dos Santos',
     cargo: 'Diretora · Loja 01',
-    email: 'helena@gabypratas.com.br',
-    iniciais: 'HV',
+    email: 'gabrielly@gabypratas.com.br',
+    iniciais: 'GTS',
   };
 }

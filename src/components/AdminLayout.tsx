@@ -221,11 +221,11 @@ export function AdminLayout({
         <div className="flex items-center justify-between gap-2">
           <div className="flex min-w-0 items-center gap-3">
             <div className="flex h-9 w-9 shrink-0 items-center justify-center border border-hairline bg-onyx text-xs font-medium text-silver-light">
-              {usuario?.iniciais || 'HV'}
+              {usuario?.iniciais || 'GTS'}
             </div>
             <div className="min-w-0">
               <p className="truncate text-xs font-medium text-ink-primary">
-                {usuario?.nome || 'Helena Vasconcelos'}
+                {usuario?.nome || 'Gabrielly T. Dos Santos'}
               </p>
               <p className="truncate text-[10px] font-light text-ink-secondary">
                 {usuario?.cargo || 'Diretora · Loja 01'}

@@ -12,32 +12,26 @@
  */
 
 let pgPool = null;
-let tentouConectarPg = false;
 
 async function obterPoolPostgres() {
   if (!process.env.DATABASE_URL) {
+    if (process.env.NODE_ENV === 'production' || process.env.VERCEL === '1') {
+      throw new Error('DATABASE_URL precisa ser configurada em produção.');
+    }
     return null;
   }
   if (pgPool) {
     return pgPool;
   }
-  if (tentouConectarPg) {
-    return null;
+  const pg = await import('pg');
+  if (!pg.Pool) {
+    throw new Error('O driver PostgreSQL não disponibilizou o pool de conexões.');
   }
-  tentouConectarPg = true;
-  try {
-    const pg = await import('pg');
-    const Pool = pg.Pool || pg.default?.Pool;
-    if (Pool) {
-      pgPool = new Pool({
-        connectionString: process.env.DATABASE_URL,
-      });
-      return pgPool;
-    }
-  } catch {
-    return null;
-  }
-  return null;
+  pgPool = new pg.Pool({
+    connectionString: process.env.DATABASE_URL,
+    max: 1,
+  });
+  return pgPool;
 }
 
 function sanitizarUrlImagem(url) {

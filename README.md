@@ -91,12 +91,14 @@ npm install
 ### 2. Configurar variáveis de ambiente
 Copie `.env.example` para `.env` e ajuste conforme seu ambiente:
 
-- `ADMIN_PASSWORD`: senha fixa do painel administrativo; configure-a em produção para manter a senha entre reinicializações.
-- `ADMIN_SETUP_KEY`: segredo de provisionamento com pelo menos 32 caracteres, exigido para configurar a senha inicial quando `ADMIN_PASSWORD` não estiver definida. Gere-o e compartilhe-o por um canal seguro com quem fará a configuração; não o inclua no código-fonte nem em arquivos públicos e use o setup somente por HTTPS quando acessível pela rede. Nesse modo, `/admin` exibe o formulário de primeiro acesso e o setup mantém a senha apenas em memória; configure `ADMIN_PASSWORD` para uso persistente, especialmente em produção.
-- `DATABASE_URL`: string de conexão PostgreSQL / Supabase *(opcional)*. Se não estiver preenchida, o sistema inicia automaticamente com dados em memória pré-populados para testes imediatos.
+- `ADMIN_PASSWORD`: senha fixa do painel administrativo; configure-a no Vercel para manter o acesso entre instâncias.
+- `ADMIN_SETUP_KEY`: segredo de provisionamento para o setup inicial local, com pelo menos 32 caracteres. Em produção, configure `ADMIN_PASSWORD` diretamente no Vercel; o setup em memória não é persistente entre instâncias.
+- `DATABASE_URL`: string de conexão PostgreSQL do Supabase. É obrigatória no Vercel; sem ela, o fallback em memória só é usado no desenvolvimento local e não persiste dados.
+- `SESSION_SECRET`: segredo estável de pelo menos 16 caracteres, obrigatório no Vercel para que sessões administrativas continuem válidas entre instâncias. Gere com `node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"`.
+- `SUPABASE_URL`: URL do projeto Supabase; neste projeto, é apenas informativa e não substitui `DATABASE_URL`.
 
-### 3. Banco de dados PostgreSQL / Supabase (opcional)
-Execute o arquivo `schema.sql` no seu banco PostgreSQL ou no SQL Editor do Supabase para criar todas as tabelas (`lojas`, `usuarios_admin`, `produtos`, `vendas`, `venda_itens`) e inserir os dados iniciais da Loja 1 (`gabypratas`).
+### 3. Banco de dados PostgreSQL / Supabase
+Em produção, configure `DATABASE_URL` com a string PostgreSQL do Supabase. O banco precisa ter as tabelas `lojas`, `usuarios_admin`, `produtos`, `vendas` e `venda_itens`, incluindo a loja de slug `gabypratas`. Este repositório não contém um arquivo `schema.sql`; se as tabelas ainda não foram criadas, prepare e execute o schema correspondente antes de testar a API.
 
 ### 4. Iniciar o servidor
 ```bash

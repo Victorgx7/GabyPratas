@@ -15,10 +15,15 @@ import crypto from 'crypto';
  *   `Authorization: Bearer <token>` (mantido apenas em memória no cliente).
  */
 
+const sessionSecret = process.env.SESSION_SECRET || '';
+if (
+  (process.env.NODE_ENV === 'production' || process.env.VERCEL === '1') &&
+  sessionSecret.length < 16
+) {
+  throw new Error('SESSION_SECRET precisa ter pelo menos 16 caracteres em produção.');
+}
 const SESSION_SECRET =
-  process.env.SESSION_SECRET && process.env.SESSION_SECRET.length >= 16
-    ? process.env.SESSION_SECRET
-    : crypto.randomBytes(32).toString('hex');
+  sessionSecret.length >= 16 ? sessionSecret : crypto.randomBytes(32).toString('hex');
 
 const DURACAO_SESSAO_MS = 12 * 60 * 60 * 1000; // 12 horas
 

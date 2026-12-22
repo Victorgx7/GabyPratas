@@ -1,0 +1,90 @@
+[
+  {
+    "id": "anel-solitario-eclat",
+    "nome": "Anel Solitário Éclat",
+    "categoria": "Anéis",
+    "material": "Prata 925",
+    "preco": 289.9,
+    "parcelamento": "3x de R$ 96,63 sem juros",
+    "imagem": "/images/anel-solitario-eclat.jpg",
+    "imagemHover": "/images/anel-solitario-eclat-hover.jpg",
+    "descricao": "Aro fino em Prata 925 com zircônia lapidação brilhante cravada em quatro garras minimalistas."
+  },
+  {
+    "id": "anel-signet-lumiere",
+    "nome": "Anel Dueto Lumière",
+    "categoria": "Anéis",
+    "material": "Banho de Ouro 18k",
+    "preco": 349.9,
+    "parcelamento": "4x de R$ 87,48 sem juros",
+    "imagem": "/images/anel-signet-lumiere.jpg",
+    "imagemHover": "/images/anel-signet-lumiere-hover.jpg",
+    "descricao": "Silhueta escultural contemporânea com banho de ouro 18k e brilho acetinado discreto."
+  },
+  {
+    "id": "colar-veneziana-aurora",
+    "nome": "Colar Veneziana Aurora",
+    "categoria": "Colares",
+    "material": "Prata 925",
+    "preco": 399.9,
+    "parcelamento": "4x de R$ 99,98 sem juros",
+    "imagem": "/images/colar-veneziana-aurora.jpg",
+    "imagemHover": "/images/colar-veneziana-aurora-hover.jpg",
+    "descricao": "Corrente veneziana delicada em Prata 925 com pingente solitário de luminosidade cristalina."
+  },
+  {
+    "id": "colar-medalhao-solaris",
+    "nome": "Colar Medalhão Solaris",
+    "categoria": "Colares",
+    "material": "Banho de Ouro 18k",
+    "preco": 469.9,
+    "parcelamento": "5x de R$ 93,98 sem juros",
+    "imagem": "/images/colar-medalhao-solaris.jpg",
+    "imagemHover": "/images/colar-medalhao-solaris-hover.jpg",
+    "descricao": "Medalhão texturizado em banho de ouro 18k sobre corrente fina de caimento elegante."
+  },
+  {
+    "id": "brinco-argola-sculpt",
+    "nome": "Brinco Argola Sculpt",
+    "categoria": "Brincos",
+    "material": "Prata 925",
+    "preco": 249.9,
+    "parcelamento": "3x de R$ 83,30 sem juros",
+    "imagem": "/images/brinco-argola-sculpt.jpg",
+    "imagemHover": "/images/brinco-argola-sculpt-hover.jpg",
+    "descricao": "Argola robusta com textura orgânica martelada à mão em Prata 925 e fecho click seguro."
+  },
+  {
+    "id": "brinco-gota-champagne",
+    "nome": "Brinco Argola Champagne",
+    "categoria": "Brincos",
+    "material": "Banho de Ouro 18k",
+    "preco": 299.9,
+    "parcelamento": "3x de R$ 99,97 sem juros",
+    "imagem": "/images/brinco-gota-champagne.jpg",
+    "imagemHover": "/images/brinco-gota-champagne-hover.jpg",
+    "descricao": "Design anatômico com acabamento dourado champanhe suave e banho de ouro 18k hipoalergênico."
+  },
+  {
+    "id": "pulseira-tennis-noire",
+    "nome": "Pulseira Tennis Noiré",
+    "categoria": "Pulseiras",
+    "material": "Prata 925",
+    "preco": 529.9,
+    "parcelamento": "6x de R$ 88,32 sem juros",
+    "imagem": "/images/pulseira-tennis-noire.jpg",
+    "imagemHover": "/images/pulseira-tennis-noire-hover.jpg",
+    "descricao": "Clássica pulseira riviera em Prata 925 cravada com microzircônias de alto brilho e ponto gota."
+  },
+  {
+    "id": "pulseira-elo-vermeil",
+    "nome": "Pulseira Elo Vermeil",
+    "categoria": "Pulseiras",
+    "material": "Banho de Ouro 18k",
+    "preco": 379.9,
+    "parcelamento": "4x de R$ 94,98 sem juros",
+    "imagem": "/images/pulseira-elo-vermeil.jpg",
+    "imagemHover": "/images/pulseira-elo-vermeil-hover.jpg",
+    "descricao": "Bracelete estruturado e detalhes em relevo com banho de ouro 18k e verniz protetor."
+  }
+]
